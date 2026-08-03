@@ -2,7 +2,7 @@
 <CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
     <deploymentStatus>Deployed</deploymentStatus>
     <description
-  >Stores user feedback for the Provus Express Quoting application.</description>
+  >Stores user feedback for the CPQ Express Quoting application.</description>
     <enableActivities>false</enableActivities>
     <enableBulkApi>true</enableBulkApi>
     <enableFeeds>false</enableFeeds>
@@ -11,13 +11,13 @@
     <enableSearch>true</enableSearch>
     <enableSharing>true</enableSharing>
     <enableStreamingApi>true</enableStreamingApi>
-    <label>Provus Feedback</label>
+    <label>CPQ Express Feedback</label>
     <nameField>
         <displayFormat>FB-{0000}</displayFormat>
         <label>Feedback ID</label>
         <type>AutoNumber</type>
     </nameField>
-    <pluralLabel>Provus Feedbacks</pluralLabel>
+    <pluralLabel>CPQ Express Feedbacks</pluralLabel>
     <sharingModel>ReadWrite</sharingModel>
     <visibility>Public</visibility>
 </CustomObject>

@@ -2,8 +2,8 @@
 <CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
     <customSettingsType>Hierarchy</customSettingsType>
     <description
-  >Stores company information settings for Provus Express Quoting</description>
+  >Stores company information settings for CPQ Express Quoting</description>
     <enableFeeds>false</enableFeeds>
-    <label>Provus Company Settings</label>
+    <label>CPQ Express Company Settings</label>
     <visibility>Public</visibility>
 </CustomObject>

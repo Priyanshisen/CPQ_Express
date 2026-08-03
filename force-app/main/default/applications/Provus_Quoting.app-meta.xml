@@ -38,7 +38,7 @@
     <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
     <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
     <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
-    <label>Provus Quoting</label>
+    <label>CPQ Express Quoting</label>
     <navType>Standard</navType>
     <tabs>Resource_Role__c</tabs>
     <tabs>standard-Quote</tabs>

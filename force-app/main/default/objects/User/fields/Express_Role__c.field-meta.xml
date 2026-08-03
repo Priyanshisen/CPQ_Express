@@ -2,7 +2,7 @@
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Express_Role__c</fullName>
     <description
-  >Role assigned to user in Provus Express Quoting app.</description>
+  >Role assigned to user in CPQ Express Quoting app.</description>
     <label>Express Role</label>
     <required>false</required>
     <trackFeedHistory>false</trackFeedHistory>

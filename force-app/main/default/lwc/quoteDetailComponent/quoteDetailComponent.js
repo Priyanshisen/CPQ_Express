@@ -16,7 +16,7 @@ import evaluateQuoteHealth from "@salesforce/apex/QuoteHealthAdvisor.evaluateQuo
 import Id from "@salesforce/user/Id";
 
 /**
- * @description Main Quote Detail Component for the Provus Express Quoting application.
+ * @description Main Quote Detail Component for the CPQ Express Quoting application.
  * Manages the top-level quote views including Summary, Line Items, PDF Generation, and Approval Workflows.
  */
 export default class QuoteDetailComponent extends NavigationMixin(
@@ -219,7 +219,7 @@ export default class QuoteDetailComponent extends NavigationMixin(
       return (
         'Submit quote "' +
         this.quote.QuoteNumber +
-        '" for approval by Provus Express Quoting Users.'
+        '" for approval by CPQ Express Quoting Users.'
       );
     if (this.approvalAction === "Approve")
       return "Are you sure you want to approve this quote?";

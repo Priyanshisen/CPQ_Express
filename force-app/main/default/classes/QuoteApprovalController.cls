@@ -200,7 +200,7 @@ public without sharing class QuoteApprovalController {
         submitStep.id = quoteId;
         submitStep.status = 'Submitted';
         submitStep.statusLabel = 'Submitted';
-        submitStep.comments = 'Submitted using Provus Express tool';
+        submitStep.comments = 'Submitted using CPQ Express tool';
         submitStep.actorName = q.CreatedBy.Name;
         submitStep.createdDate = (q.Status == 'Pending Approval')
           ? q.LastModifiedDate

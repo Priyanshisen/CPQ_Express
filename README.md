@@ -1,6 +1,6 @@
-# Provus Express Quoting
+# CPQ Express Quoting
 
-Provus Express Quoting is a modern, high-performance CPQ (Configure, Price, Quote) application built natively on Salesforce. It enhances the standard quoting workflow by introducing interactive margin simulations, dynamic timeline visualization, custom quoting additions (labor roles and add-ons), and seamless PDF generation.
+CPQ Express Quoting is a modern, high-performance CPQ (Configure, Price, Quote) application built natively on Salesforce. It enhances the standard quoting workflow by introducing interactive margin simulations, dynamic timeline visualization, custom quoting additions (labor roles and add-ons), and seamless PDF generation.
 
 ## 🚀 Key Features
 
@@ -19,7 +19,7 @@ This application emphasizes security and strict engineering patterns across its 
     *   **Controllers** (`QuoteService`, `QuoteApprovalController`): Serve as strictly guarded REST-like `@AuraEnabled` endpoints for the frontend LWC framework.
     *   **Services**: Encapsulate high-volume DML patterns and mathematical logic (e.g. margin tracking, rollup recalculations).
     *   **Selectors**: Separate raw SOQL extractions to maintain predictable and scalable query loads.
-*   **Data Security**: Embraces native explicit `with sharing`/`without sharing` directives to securely expose data only where contextually appropriate, coupled with restricted Permission Sets (`Provus_Quote_Manager`, `Provus_Quote_User`).
+*   **Data Security**: Embraces native explicit `with sharing`/`without sharing` directives to securely expose data only where contextually appropriate, coupled with restricted Permission Sets (`CPQ_Quote_Manager`, `CPQ_Quote_User`).
 
 ## 🗄️ Object Schema (Entity-Relationship Diagram)
 
@@ -86,5 +86,5 @@ erDiagram
     sf project deploy start
     ```
 3. Assign the base permission sets to users evaluating the tool:
-    *   `Provus_Quote_User`: Base level read/write functionality
-    *   `Provus_Quote_Manager`: Extends functionality to allow modifications to approval structures and company settings configuration within the App view.
+    *   `CPQ_Quote_User`: Base level read/write functionality
+    *   `CPQ_Quote_Manager`: Extends functionality to allow modifications to approval structures and company settings configuration within the App view.

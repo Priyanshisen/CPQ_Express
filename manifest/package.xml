@@ -43,7 +43,7 @@
         <name>AppMenu</name>
     </types>
     <types>
-        <members>Provus_Quoting</members>
+        <members> CPQ_Quoting</members>
         <name>CustomApplication</name>
     </types>
     <types>

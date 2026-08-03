@@ -11,8 +11,8 @@ private class AdminSettingsControllerTest {
     User adminUser = new User(
       FirstName = 'Admin',
       LastName = 'Tester',
-      Email = 'admintester_cs@testprovus.invalid',
-      Username = 'admintester_cs@testprovus.invalid',
+      Email = 'admintester_cs@testcpqexpress.invalid',
+      Username = 'admintester_cs@testcpqexpress.invalid',
       Alias = 'admt',
       TimeZoneSidKey = 'America/Los_Angeles',
       LocaleSidKey = 'en_US',
@@ -37,7 +37,7 @@ private class AdminSettingsControllerTest {
     User adminUser = [
       SELECT Id
       FROM User
-      WHERE Username = 'admintester_cs@testprovus.invalid'
+      WHERE Username = 'admintester_cs@testcpqexpress.invalid'
       LIMIT 1
     ];
     System.runAs(adminUser) {
@@ -80,8 +80,8 @@ private class AdminSettingsControllerTest {
     User stdUser = new User(
       FirstName = 'Std',
       LastName = 'User',
-      Email = 'stduser_cs@testprovus.invalid',
-      Username = 'stduser_cs@testprovus.invalid',
+      Email = 'stduser_cs@testcpqexpress.invalid',
+      Username = 'stduser_cs@testcpqexpress.invalid',
       Alias = 'stdu',
       TimeZoneSidKey = 'America/Los_Angeles',
       LocaleSidKey = 'en_US',
@@ -120,14 +120,14 @@ private class AdminSettingsControllerTest {
     User adminUser = [
       SELECT Id
       FROM User
-      WHERE Username = 'admintester_cs@testprovus.invalid'
+      WHERE Username = 'admintester_cs@testcpqexpress.invalid'
       LIMIT 1
     ];
     System.runAs(adminUser) {
       Test.startTest();
       Boolean threw = false;
       try {
-        // Pass a name that exceeds the 80 character limit to force a DML exception on Provus_Company_Settings__c
+        // Pass a name that exceeds the 80 character limit to force a DML exception on Company_Settings__c
         AdminSettingsController.saveCompanySettings(
           'Toolong'.repeat(50), '', '', '', '', '', '', '', '', ''
         );
