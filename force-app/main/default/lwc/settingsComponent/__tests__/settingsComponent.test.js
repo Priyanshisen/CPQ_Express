@@ -36,7 +36,7 @@ jest.mock(
 jest.mock(
   "@salesforce/apex/AdminSettingsController.getCompanySettings",
   () => ({
-    default: jest.fn(() => Promise.resolve({ companyName: "Provus Inc" }))
+    default: jest.fn(() => Promise.resolve({ companyName: "CPQ Express Inc" }))
   }),
   { virtual: true }
 );
@@ -157,6 +157,6 @@ describe("c-settings-component", () => {
       'input[data-field="companyName"]'
     );
     expect(nameInput).not.toBeNull();
-    expect(nameInput.value).toBe("Provus Inc");
+    expect(nameInput.value).toBe("CPQ Express Inc");
   });
 });

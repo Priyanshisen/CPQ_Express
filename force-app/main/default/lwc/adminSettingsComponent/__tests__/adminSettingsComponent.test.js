@@ -26,7 +26,7 @@ jest.mock(
 jest.mock(
   "@salesforce/apex/AdminSettingsController.getCompanySettings",
   () => ({
-    default: jest.fn(() => Promise.resolve({ companyName: "Provus Global" }))
+    default: jest.fn(() => Promise.resolve({ companyName: "CPQ Express" }))
   }),
   { virtual: true }
 );
@@ -75,7 +75,7 @@ describe("c-admin-settings-component", () => {
       'input[data-field="companyName"]'
     );
     expect(companyInput).not.toBeNull();
-    expect(companyInput.value).toBe("Provus Global");
+    expect(companyInput.value).toBe("CPQ Express");
   });
 
   it("switches to Team tab and renders users", async () => {

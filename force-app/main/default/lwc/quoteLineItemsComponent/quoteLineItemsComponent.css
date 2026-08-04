@@ -1,14 +1,14 @@
 :host {
-  --primary-color: #0176d3;
-  --primary-light: #0b5cab;
-  --secondary-color: #1b96ff;
-  --bg-dark: #f3f4f6;
+  --primary-color: #6366f1;
+  --primary-light: #8b5cf6;
+  --secondary-color: #6366f1;
+  --bg-dark: #f4f6fb;
   --card-bg: #ffffff;
-  --text-main: #080707;
-  --text-muted: #475569;
-  --success-color: #04844b;
-  --danger-color: #ea001e;
-  --border-color: #e5e7eb;
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+  --success-color: #10b981;
+  --danger-color: #ef4444;
+  --border-color: #e2e8f0;
   --lwc-formLabelTextColor: var(--text-muted);
   --lwc-colorTextLabel: var(--text-muted);
   --sds-c-input-label-color: var(--text-muted);
@@ -37,12 +37,13 @@
 }
 
 .premium-header {
-  background: #f8fafc;
-  border-bottom: 1px solid var(--border-color);
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
   padding: 1.5rem 2rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.15);
 }
 
 .premium-header-content {
@@ -52,19 +53,21 @@
 }
 
 .premium-header h1 {
-  font-size: 1.5rem;
-  font-weight: 700;
+  font-size: 1.375rem;
+  font-weight: 800;
   margin: 0;
-  color: var(--text-main);
+  color: #ffffff;
+  letter-spacing: -0.02em;
 }
 
 .premium-header-icon {
-  background: var(--secondary-color);
-  border-radius: 8px;
-  padding: 0.5rem;
+  background: rgba(99,102,241,0.25);
+  border: 1px solid rgba(99,102,241,0.4);
+  border-radius: 10px;
+  padding: 0.6rem;
 }
 .premium-header-icon lightning-icon {
-  --sds-c-icon-color-foreground-default: #ffffff;
+  --sds-c-icon-color-foreground-default: #a5b4fc;
 }
 
 .header-actions {
@@ -110,7 +113,7 @@
   display: flex;
   align-items: center;
   padding: 0.65rem 0.75rem;
-  background: #f1f5f9;
+  background: rgba(99,102,241,0.04);
   border-bottom: 1px solid var(--border-color);
   border-top: 2px solid #e2e8f0;
   cursor: pointer;
@@ -120,7 +123,7 @@
 }
 
 .phase-header-row:hover {
-  background: #e8edf3;
+  background: rgba(99,102,241,0.08);
 }
 
 .phase-header-row:first-child {
@@ -148,13 +151,13 @@
   letter-spacing: 0.05em;
   cursor: pointer;
   margin-left: 1rem;
-  padding: 0.2rem 0.5rem;
-  border-radius: 4px;
+  padding: 0.2rem 0.6rem;
+  border-radius: 5px;
   transition: all 0.15s ease;
 }
 
 .add-item-link:hover {
-  background: #dbeafe;
+  background: rgba(99,102,241,0.1);
   color: var(--primary-color);
 }
 
@@ -210,7 +213,7 @@
 
 .inline-input:focus {
   border-color: var(--primary-color);
-  box-shadow: 0 0 0 2px rgba(1, 118, 211, 0.15);
+  box-shadow: 0 0 0 3px rgba(99,102,241,0.15);
 }
 
 .input-with-label {
@@ -295,9 +298,9 @@
 
 .item-type-card:hover {
   border-color: var(--primary-color);
-  background: #eff6ff;
-  transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(1, 118, 211, 0.15);
+  background: rgba(99,102,241,0.06);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(99,102,241,0.2);
 }
 
 /* Modals dark theme styling */
