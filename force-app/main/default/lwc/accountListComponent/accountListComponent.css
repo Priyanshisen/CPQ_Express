@@ -1,32 +1,32 @@
 /* ═══════════════════════════════════════════════════
    Account List Component — CPQ Express
-   Design: Clean enterprise SaaS
+   Design: Premium CPQ Express design system
    ═══════════════════════════════════════════════════ */
 
 :host {
-  --brand: #475569;
-  --brand-hover: #334155;
-  --brand-soft: #f1f5f9;
+  --brand: #6366f1;
+  --brand-hover: #4f46e5;
+  --brand-soft: rgba(99,102,241,0.1);
 
   --surface-0: #ffffff;
-  --surface-1: #f8f9fb;
-  --surface-2: #f1f3f5;
+  --surface-1: #f4f6fb;
+  --surface-2: #eef0f6;
 
-  --ink: #1a1a2e;
-  --ink-secondary: #5c5f6e;
-  --ink-tertiary: #9ca3af;
+  --ink: #0f172a;
+  --ink-secondary: #475569;
+  --ink-tertiary: #94a3b8;
 
-  --border: #b3bcc7;
-  --border-strong: #8a96a3;
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
   --teal: #3a5a40;
   --teal-soft: #edf1e6;
 
   display: block;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   color: var(--ink);
   font-weight: 500;
   --lwc-fontWeightRegular: 500;
-  --lwc-colorTextDefault: #000000;
+  --lwc-colorTextDefault: #0f172a;
 }
 
 .accounts-container {
@@ -62,7 +62,7 @@
 
 .premium-header-icon {
   background: var(--teal);
-  border-radius: 8px;
+  border-radius: 9px;
   padding: 0.5rem;
 }
 .premium-header-icon lightning-icon {
@@ -128,7 +128,7 @@
   background: var(--teal);
   color: #fff;
   border: none;
-  border-radius: 8px;
+  border-radius: 9px;
   font-size: 0.8125rem;
   font-weight: 600;
   cursor: pointer;
@@ -162,7 +162,7 @@
 /* ───── Table ───── */
 .table-container {
   border: 1px solid var(--border);
-  border-radius: 8px;
+  border-radius: 9px;
   overflow: hidden;
 }
 

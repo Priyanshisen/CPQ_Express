@@ -2,6 +2,20 @@
   <div class="app-layout">
     <!-- Left Sidebar Navigation -->
     <nav class="sidebar">
+      <!-- Brand Header -->
+      <div class="sidebar-brand">
+        <div class="brand-icon-wrap">
+          <lightning-icon
+            icon-name="utility:quote"
+            size="x-small"
+          ></lightning-icon>
+        </div>
+        <div>
+          <span class="brand-name">CPQ Express</span>
+          <span class="brand-sub">Quoting Platform</span>
+        </div>
+      </div>
+
       <div class="sidebar-top">
         <!-- Create Quote CTA -->
         <button class="create-quote-btn" onclick={handleCreateQuote}>
@@ -10,9 +24,10 @@
             size="xx-small"
             variant="inverse"
           ></lightning-icon>
-          <span>Create Quote</span>
+          <span>+ New Quote</span>
         </button>
 
+        <div class="nav-section-label">Main</div>
         <a
           href="javascript:void(0);"
           class={dashboardClass}
@@ -52,6 +67,8 @@
           ></lightning-icon>
           <span>Accounts</span>
         </a>
+
+        <div class="nav-section-label">Catalog</div>
         <a
           href="javascript:void(0);"
           class={resourceRolesClass}

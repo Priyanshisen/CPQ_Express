@@ -46,7 +46,7 @@
 }
 
 .sidebar-item {
-  border-radius: 8px;
+  border-radius: 9px;
   margin-bottom: 4px;
   transition: background 0.15s;
 }
@@ -72,7 +72,7 @@
   color: #3e3e3c;
   text-decoration: none;
   font-size: 0.875rem;
-  border-radius: 8px;
+  border-radius: 9px;
   cursor: pointer;
 }
 
@@ -518,7 +518,7 @@
   gap: 16px;
   padding: 16px;
   border: 1px solid #e5e5e5;
-  border-radius: 8px;
+  border-radius: 9px;
   background: #fafafa;
 }
 
@@ -526,7 +526,7 @@
   width: 44px;
   height: 44px;
   background: #e8f0ff;
-  border-radius: 8px;
+  border-radius: 9px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -701,7 +701,7 @@
   align-items: flex-start;
   gap: 12px;
   border: 1.5px solid #e5e5e5;
-  border-radius: 8px;
+  border-radius: 9px;
   padding: 14px;
   margin-bottom: 10px;
   cursor: pointer;
