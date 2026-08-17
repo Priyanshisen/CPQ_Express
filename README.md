@@ -1,6 +1,7 @@
 # CPQ Express Quoting
 
-CPQ Express Quoting is a modern, high-performance CPQ (Configure, Price, Quote) application built natively on Salesforce. It enhances the standard quoting workflow by introducing interactive margin simulations, dynamic timeline visualization, custom quoting additions (labor roles and add-ons), and seamless PDF generation.
+CPQ Express Quoting is a modern, high-performance CPQ (Configure, Price, Quote) application built natively on Salesforce. It enhances the standard quoting workflow by introducing interactive margin simulations, dynamic timeline visualization, custom quoting additions (labor roles and add-ons), and seamless PDF generation and calculation.
+
 
 ## 🚀 Key Features
 
